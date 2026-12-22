@@ -1,9 +1,10 @@
+## Team
+
 - **Manuel Manish Zachariah** ([@MZ2839](https://github.com/MZ2839)): alert escalation ladder, E.164 phone number handling
 - **Shreeyanshu Kumar Jha** ([@shreeyanshujha](https://github.com/shreeyanshujha)): backend, detection engine, Fitbit integration
 - **Sageabdallah** ([@Sageabdallah](https://github.com/Sageabdallah)): onboarding flow, live dashboard
 - **Hannah Vahabi** ([@Hannah-Vahabi](https://github.com/Hannah-Vahabi)): wearable monitoring intake forms
 - **ESPV17** ([@ESPV17](https://github.com/ESPV17)): website page
-
 # Hackathon1 — Care Companion
 
 First Hackathon experience — Hack the Gong 2026, aged care challenge track.
@@ -301,14 +302,3 @@ per user, which is also why each scenario has its own demo user.
 - The telemetry schema is identical for the watch pipeline and the
   simulator, so everything demoed via buttons is exactly what the watch
   path exercises.
-
-
-
-
-## Team
-
-- **Manuel Manish Zachariah** ([@MZ2839](https://github.com/MZ2839)): alert escalation ladder, E.164 phone number handling
-- **Shreeyanshu Kumar Jha** ([@shreeyanshujha](https://github.com/shreeyanshujha)): backend, detection engine, Fitbit integration
-- **Sageabdallah** ([@Sageabdallah](https://github.com/Sageabdallah)): onboarding flow, live dashboard
-- **Hannah Vahabi** ([@Hannah-Vahabi](https://github.com/Hannah-Vahabi)): wearable monitoring intake forms
-- **ESPV17** ([@ESPV17](https://github.com/ESPV17)): website page
